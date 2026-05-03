@@ -3,7 +3,7 @@ import os
 import json
 import time
 
-TOKEN = os.getenv("8601340130:AAHjXHycNv66Hc0xvzNc06HJNRr3l56ytC8")
+TOKEN = os.getenv("BOT_TOKEN")
 bot = telebot.TeleBot(TOKEN)
 
 ADMINS = [12345678]  # ← вставь свой Telegram ID
